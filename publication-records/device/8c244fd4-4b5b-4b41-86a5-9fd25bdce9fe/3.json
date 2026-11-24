@@ -1,0 +1,29 @@
+{
+  "documentId": "8c244fd4-4b5b-4b41-86a5-9fd25bdce9fe",
+  "revision": 3,
+  "kind": "device",
+  "title": "TXW818-ST7701S-5.5inch-hor",
+  "version": "1.0.1",
+  "metadata": {
+    "creator": "system",
+    "createdAt": "2026-11-19T13:20:33.179Z",
+    "updatedAt": "2026-11-24T11:53:15.261Z"
+  },
+  "deviceInfo": true,
+  "compatibility": {
+    "minAppVersion": "0.1.86",
+    "dependencies": []
+  },
+  "files": [
+    {
+      "path": "device-info/packages/panel-06c6790d7e40-1.0.1.auroradevice",
+      "sha256": "1573dfc99a319d611d4e00e97ba408de2fa5a8922ba3317abaf0b6c4c323b941",
+      "bytes": 171304
+    },
+    {
+      "path": "device-info/catalog.json",
+      "sha256": "5f14a3269a4d041792f7ec54ac8ff28591c7ea45aeb1331eb34ad9a1633d849f",
+      "bytes": 781
+    }
+  ]
+}

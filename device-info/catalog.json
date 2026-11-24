@@ -1,0 +1,27 @@
+{
+  "format": "aurora-device-info-catalog",
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "panel-06c6790d7e40",
+      "name": {
+        "en-US": "Unnamed display",
+        "ja-JP": "名称未定のディスプレイ",
+        "zh-CN": "未命名显示",
+        "zh-TW": "未命名顯示",
+        "ru-RU": "Безымянный дисплей",
+        "pt-BR": "Exibição sem nome",
+        "ko-KR": "UD51L 디스플레이"
+      },
+      "version": "1.0.1",
+      "url": "packages/panel-06c6790d7e40-1.0.1.auroradevice",
+      "sha256": "1573dfc99a319d611d4e00e97ba408de2fa5a8922ba3317abaf0b6c4c323b941",
+      "bytes": 171304,
+      "minAppVersion": "0.1.86",
+      "compatibility": {
+        "minAppVersion": "0.1.86",
+        "dependencies": []
+      }
+    }
+  ]
+}
