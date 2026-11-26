@@ -1,0 +1,39 @@
+{
+  "documentId": "1a7b2ee8-e65d-42c1-99b9-be7779e0bfa7",
+  "revision": 4,
+  "kind": "theme",
+  "title": "poppy 플라워",
+  "version": "1.0.1",
+  "metadata": {
+    "creator": "doo",
+    "createdAt": "2026-11-26T02:47:14.157Z",
+    "updatedAt": "2026-11-26T04:27:12.135Z"
+  },
+  "compatibility": {
+    "minAppVersion": "0.1.85",
+    "dependencies": [
+      {
+        "type": "mini",
+        "id": "little-room-cat",
+        "minVersion": "0.0.0"
+      },
+      {
+        "type": "game",
+        "id": "league-of-legends",
+        "minVersion": "0.0.0"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "themes/packages/custom-ed28aa01-1.0.1.auroratheme",
+      "sha256": "5c806c0b3517e1d66491d4dd029d1ed5ea6d2d81c01c48aa26f1c3605ab1217e",
+      "bytes": 21686
+    },
+    {
+      "path": "themes/catalog.json",
+      "sha256": "3098b99396cad6890efd0b76b4c4b1339def465216f65eb137d683f108cc025e",
+      "bytes": 4371
+    }
+  ]
+}

@@ -1,0 +1,758 @@
+{
+  "format": "aurora-device-theme",
+  "schemaVersion": 2,
+  "packageId": "custom-ed28aa01",
+  "version": "1.0.1",
+  "id": "custom-ed28aa01",
+  "name": "Warm sand",
+  "sourceId": "template",
+  "sourceSize": {
+    "width": 480,
+    "height": 480
+  },
+  "background": {
+    "schemaVersion": 1,
+    "name": "Warm sand",
+    "designs": {
+      "square": {
+        "width": 480,
+        "height": 480,
+        "background": "#f5efdf",
+        "nodes": [
+          {
+            "id": "kicker",
+            "type": "text",
+            "x": 26,
+            "y": 17,
+            "w": 285,
+            "h": 23,
+            "color": "#384a3e",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "HERBARIUM   /   FIELD NOTES",
+            "bind": "",
+            "fontSize": 13,
+            "fontFamily": "Segoe UI",
+            "weight": 700,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "no",
+            "type": "text",
+            "x": 355,
+            "y": 17,
+            "w": 99,
+            "h": 23,
+            "color": "#384a3e",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "PL.  01",
+            "bind": "",
+            "fontSize": 13,
+            "fontFamily": "Segoe UI",
+            "weight": 700,
+            "align": "right",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "line",
+            "type": "box",
+            "x": 26,
+            "y": 49,
+            "w": 428,
+            "h": 1,
+            "color": "#65715c",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "flowers",
+            "type": "image",
+            "x": 177,
+            "y": 52,
+            "w": 298,
+            "h": 397,
+            "color": "#ffffff",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "asset": "2eab88e455fbf7f1bc29c597361e182c6feb8da5725785d417336309999d5305.svg",
+            "fit": "contain",
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "clock",
+            "type": "text",
+            "x": 21,
+            "y": 69,
+            "w": 245,
+            "h": 85,
+            "color": "#2d4034",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "10:08",
+            "bind": "time",
+            "fontSize": 62,
+            "fontFamily": "Segoe UI",
+            "weight": 400,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "label",
+            "type": "text",
+            "x": 27,
+            "y": 261,
+            "w": 180,
+            "h": 22,
+            "color": "#986048",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "SPECIMEN    001",
+            "bind": "",
+            "fontSize": 12,
+            "fontFamily": "Segoe UI",
+            "weight": 700,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "title",
+            "type": "text",
+            "x": 22,
+            "y": 283,
+            "w": 200,
+            "h": 65,
+            "color": "#314537",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "Poppy",
+            "bind": "",
+            "fontSize": 58,
+            "fontFamily": "Georgia",
+            "weight": 500,
+            "align": "left",
+            "italic": true,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "latin",
+            "type": "text",
+            "x": 27,
+            "y": 357,
+            "w": 178,
+            "h": 25,
+            "color": "#52614e",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "Papaver rhoeas",
+            "bind": "",
+            "fontSize": 18,
+            "fontFamily": "Georgia",
+            "weight": 500,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "footbg",
+            "type": "box",
+            "x": 0,
+            "y": 440,
+            "w": 480,
+            "h": 40,
+            "color": "#33473a",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "footer",
+            "type": "text",
+            "x": 26,
+            "y": 445,
+            "w": 428,
+            "h": 28,
+            "color": "#f5efdf",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "BOTANICAL SERIES                                    FLORA  /  I",
+            "bind": "",
+            "fontSize": 12,
+            "fontFamily": "Segoe UI",
+            "weight": 600,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          }
+        ]
+      },
+      "portrait": {
+        "width": 480,
+        "height": 800,
+        "background": "#f5efdf",
+        "nodes": [
+          {
+            "id": "top",
+            "type": "text",
+            "x": 30,
+            "y": 23,
+            "w": 425,
+            "h": 30,
+            "color": "#34483a",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "HERBARIUM   /   FIELD NOTES                         PL.  01",
+            "bind": "",
+            "fontSize": 14,
+            "fontFamily": "Segoe UI",
+            "weight": 700,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "rule",
+            "type": "box",
+            "x": 30,
+            "y": 63,
+            "w": 420,
+            "h": 1,
+            "color": "#65715c",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "clock",
+            "type": "text",
+            "x": 24,
+            "y": 83,
+            "w": 420,
+            "h": 98,
+            "color": "#314537",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "10:08",
+            "bind": "time",
+            "fontSize": 84,
+            "fontFamily": "Segoe UI",
+            "weight": 500,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "flowers",
+            "type": "image",
+            "x": 30,
+            "y": 187,
+            "w": 420,
+            "h": 560,
+            "color": "#ffffff",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "asset": "2eab88e455fbf7f1bc29c597361e182c6feb8da5725785d417336309999d5305.svg",
+            "fit": "contain",
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "title",
+            "type": "text",
+            "x": 25,
+            "y": 617,
+            "w": 200,
+            "h": 78,
+            "color": "#314537",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "Poppy",
+            "bind": "",
+            "fontSize": 60,
+            "fontFamily": "Georgia",
+            "weight": 500,
+            "align": "left",
+            "italic": true,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "latin",
+            "type": "text",
+            "x": 30,
+            "y": 700,
+            "w": 170,
+            "h": 30,
+            "color": "#52614e",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "Papaver rhoeas",
+            "bind": "",
+            "fontSize": 19,
+            "fontFamily": "Georgia",
+            "weight": 500,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "bar",
+            "type": "box",
+            "x": 0,
+            "y": 746,
+            "w": 480,
+            "h": 54,
+            "color": "#33473a",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "foot",
+            "type": "text",
+            "x": 30,
+            "y": 757,
+            "w": 420,
+            "h": 28,
+            "color": "#f5efdf",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "BOTANICAL SERIES    /    SPECIMEN 001",
+            "bind": "",
+            "fontSize": 14,
+            "fontFamily": "Segoe UI",
+            "weight": 500,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          }
+        ]
+      },
+      "wide": {
+        "width": 800,
+        "height": 480,
+        "background": "#f5efdf",
+        "nodes": [
+          {
+            "id": "top",
+            "type": "text",
+            "x": 32,
+            "y": 19,
+            "w": 400,
+            "h": 23,
+            "color": "#34483a",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "HERBARIUM   /   FIELD NOTES",
+            "bind": "",
+            "fontSize": 14,
+            "fontFamily": "Segoe UI",
+            "weight": 700,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "number",
+            "type": "text",
+            "x": 667,
+            "y": 19,
+            "w": 100,
+            "h": 23,
+            "color": "#34483a",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "PL.  01",
+            "bind": "",
+            "fontSize": 14,
+            "fontFamily": "Segoe UI",
+            "weight": 500,
+            "align": "right",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "rule",
+            "type": "box",
+            "x": 32,
+            "y": 51,
+            "w": 736,
+            "h": 1,
+            "color": "#65715c",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "flowers",
+            "type": "image",
+            "x": 400,
+            "y": 54,
+            "w": 345,
+            "h": 402,
+            "color": "#ffffff",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "asset": "2eab88e455fbf7f1bc29c597361e182c6feb8da5725785d417336309999d5305.svg",
+            "fit": "contain",
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "clock",
+            "type": "text",
+            "x": 25,
+            "y": 69,
+            "w": 400,
+            "h": 126,
+            "color": "#314537",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "10:08",
+            "bind": "time",
+            "fontSize": 98,
+            "fontFamily": "Segoe UI",
+            "weight": 500,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "label",
+            "type": "text",
+            "x": 32,
+            "y": 240,
+            "w": 250,
+            "h": 23,
+            "color": "#986048",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "SPECIMEN    001",
+            "bind": "",
+            "fontSize": 13,
+            "fontFamily": "Segoe UI",
+            "weight": 700,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "title",
+            "type": "text",
+            "x": 26,
+            "y": 261,
+            "w": 330,
+            "h": 85,
+            "color": "#314537",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "Poppy",
+            "bind": "",
+            "fontSize": 74,
+            "fontFamily": "Georgia",
+            "weight": 500,
+            "align": "left",
+            "italic": true,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "latin",
+            "type": "text",
+            "x": 32,
+            "y": 359,
+            "w": 250,
+            "h": 30,
+            "color": "#52614e",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "Papaver rhoeas",
+            "bind": "",
+            "fontSize": 20,
+            "fontFamily": "Georgia",
+            "weight": 500,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "bar",
+            "type": "box",
+            "x": 0,
+            "y": 440,
+            "w": 800,
+            "h": 40,
+            "color": "#33473a",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          },
+          {
+            "id": "foot",
+            "type": "text",
+            "x": 32,
+            "y": 447,
+            "w": 700,
+            "h": 24,
+            "color": "#f5efdf",
+            "opacity": 1,
+            "rotation": 0,
+            "radius": 0,
+            "text": "BOTANICAL SERIES    /    FLORA I",
+            "bind": "",
+            "fontSize": 13,
+            "fontFamily": "Segoe UI",
+            "weight": 500,
+            "align": "left",
+            "italic": false,
+            "decimals": 1,
+            "unit": "",
+            "animation": {
+              "type": "none",
+              "duration": 2000,
+              "amount": 12
+            }
+          }
+        ]
+      }
+    },
+    "images": {
+      "2eab88e455fbf7f1bc29c597361e182c6feb8da5725785d417336309999d5305.svg": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgNDAwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjQwMCIgY29sb3I9IiNhZWI3YzYiPjxkZWZzPjxnIGlkPSJsZWFmIj48cGF0aCBkPSJNMCAwUS0xNyAtMjIgLTExIC01MFE4IC0zMiAwIDBaIiBmaWxsPSIjNjQ3ODU4Ii8+PHBhdGggZD0iTTAgLTJMLTEwIC00NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzU0YTM5IiBzdHJva2Utd2lkdGg9IjEiLz48L2c+PGcgaWQ9ImZsb3dlciI+PHBhdGggZD0iTTAgOEMtMjAgMTUgLTU1IC0xIC01NSAtMjRRLTU0IC0zNCAtNDYgLTMzUS00OCAtNDQgLTM1IC00M1EtMzAgLTUyIC0yMCAtNDZRLTggLTU1IDIgLTM3UTEyIC01OCAyNiAtNDdRMzggLTUyIDQxIC00MFE1NSAtNDAgNTMgLTI4UTY1IC0yMSA1MSAtOFEzNCAxMyAwIDhaIiBmaWxsPSIjZWQ2MjQ4Ii8+PHBhdGggZD0iTTAgN1EtMzkgLTQgLTQ0IC0zMVEtMjMgLTM0IC02IC0xMVEtMTUgLTM0IC0yIC00M1ExNiAtMzUgMTQgLTExUTMxIC0zNiA0OCAtMzJRNDQgLTUgMTIgOFoiIGZpbGw9IiNmODhhNjgiLz48cGF0aCBkPSJNLTQ2IC0xM1EtMTkgLTE5IC0xIC0xUTE5IC0yNCA0NiAtMTRRMzggOSA2IDEzUS0yNyAxNyAtNDYgLTEzWiIgZmlsbD0iI2RjNDkzOSIvPjxwYXRoIGQ9Ik0tMzUgLTEwUS0xNyAwIC00IDNNMzYgLTEwUTE4IDIgOCA1TS0yNiAtMzVRLTE1IC0yNiAtOSAtMTdNMjggLTM3UTE4IC0yOSAxOCAtMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I3NDYzMiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZWxsaXBzZSBjeT0iMSIgcng9IjEwIiByeT0iNS41IiBmaWxsPSIjMzAzZDMzIi8+PGcgZmlsbD0iI2VmYzQ2NCI+PGNpcmNsZSBjeD0iLTciIGN5PSItMiIgcj0iMS41Ii8+PGNpcmNsZSBjeD0iLTIiIGN5PSItNCIgcj0iMS42Ii8+PGNpcmNsZSBjeD0iNCIgY3k9Ii0zIiByPSIxLjUiLz48Y2lyY2xlIGN4PSI4IiBjeT0iMCIgcj0iMS40Ii8+PC9nPjwvZz48L2RlZnM+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDQ1YjQ1IiBzdHJva2Utd2lkdGg9IjIuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMTQ3IDQwNVExNDAgMjg2IDIwMiA5N00xNTEgNDAzUTE0OCAzMDMgODMgMjAyTTE0OSAzOTlRMTg1IDMwMyAyNDYgMjQ2TTE0NiAzOTdRMTI5IDMyMiA1MyAyOTBNMTU2IDM1OVExNzkgMjgxIDE2MiAyMTAiLz48L2c+PHVzZSBocmVmPSIjbGVhZiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUyIDI5MCkgcm90YXRlKDI4KSBzY2FsZSgxLjIpIi8+PHVzZSBocmVmPSIjbGVhZiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTc1IDE4NSkgcm90YXRlKC0xOCkiLz48dXNlIGhyZWY9IiNsZWFmIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTkgMjcyKSByb3RhdGUoLTUyKSIvPjx1c2UgaHJlZj0iI2xlYWYiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5NyAzMDgpIHJvdGF0ZSg2NCkiLz48dXNlIGhyZWY9IiNsZWFmIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5NyAzMzIpIHJvdGF0ZSgtNTEpIHNjYWxlKC44KSIvPjx1c2UgaHJlZj0iI2Zsb3dlciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAyIDEwMCkgcm90YXRlKDE2KSBzY2FsZSgxLjQ3KSIvPjx1c2UgaHJlZj0iI2Zsb3dlciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODQgMjAzKSByb3RhdGUoLTIzKSBzY2FsZSgxLjA3KSIvPjx1c2UgaHJlZj0iI2Zsb3dlciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjQ1IDI0Nykgcm90YXRlKDIwKSBzY2FsZSguNjYpIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTIgMjg5KSByb3RhdGUoLTQ4KSI+PHBhdGggZD0iTTAgNFEtMTMgLTQgLTEwIC0yMlEtMyAtMzEgNSAtMjJRMTUgLTE1IDAgNCIgZmlsbD0iI2VmNzY1MyIvPjxwYXRoIGQ9Ik0wIDRRLTEyIC0xIC0xMiAtMTlRMCAtMTYgMCA0IiBmaWxsPSIjNWM3MjUzIi8+PC9nPjxwYXRoIGQ9Ik0xNjMgMjE1UTE0OSAyMDcgMTUxIDE5MVExNjcgMTkxIDE2MyAyMTVaIiBmaWxsPSIjNzY4NzY2Ii8+PC9zdmc+"
+    },
+    "background": "#f5efdf",
+    "accent": "#34483a",
+    "format": "square",
+    "size": {
+      "width": 480,
+      "height": 480
+    },
+    "widgets": []
+  },
+  "widgets": {
+    "enabled": true,
+    "items": []
+  },
+  "mini": {
+    "enabled": false,
+    "programId": "little-room-cat",
+    "options": {},
+    "order": [],
+    "selected": []
+  },
+  "game": {
+    "enabled": false,
+    "packageId": "league-of-legends"
+  },
+  "assets": {},
+  "metadata": {
+    "creator": "doo",
+    "createdAt": "2026-11-26T02:47:14.157Z",
+    "updatedAt": "2026-11-26T04:27:12.135Z"
+  },
+  "compatibility": {
+    "minAppVersion": "0.1.85",
+    "dependencies": [
+      {
+        "type": "mini",
+        "id": "little-room-cat",
+        "minVersion": "0.0.0"
+      },
+      {
+        "type": "game",
+        "id": "league-of-legends",
+        "minVersion": "0.0.0"
+      }
+    ]
+  }
+}

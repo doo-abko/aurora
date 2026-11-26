@@ -91,6 +91,40 @@
         "updatedAt": "2026-11-19T14:46:02.548Z"
       },
       "minAppVersion": "0.1.76"
+    },
+    {
+      "id": "custom-ed28aa01",
+      "name": {
+        "ko-KR": "Warm sand",
+        "en-US": "Warm sand"
+      },
+      "category": "theme",
+      "description": {},
+      "bytes": 21686,
+      "version": "1.0.1",
+      "url": "packages/custom-ed28aa01-1.0.1.auroratheme",
+      "sha256": "5c806c0b3517e1d66491d4dd029d1ed5ea6d2d81c01c48aa26f1c3605ab1217e",
+      "metadata": {
+        "creator": "doo",
+        "createdAt": "2026-11-26T02:47:14.157Z",
+        "updatedAt": "2026-11-26T04:27:12.135Z"
+      },
+      "minAppVersion": "0.1.85",
+      "compatibility": {
+        "minAppVersion": "0.1.85",
+        "dependencies": [
+          {
+            "type": "mini",
+            "id": "little-room-cat",
+            "minVersion": "0.0.0"
+          },
+          {
+            "type": "game",
+            "id": "league-of-legends",
+            "minVersion": "0.0.0"
+          }
+        ]
+      }
     }
   ]
 }
