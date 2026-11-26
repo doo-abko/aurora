@@ -124,6 +124,11 @@
             "minVersion": "0.0.0"
           }
         ]
+      },
+      "thumbnail": {
+        "url": "thumbnails/f4ff3f17993be3e0cae791f6d663e1a0fe26890dd57dfc9155fb7cbe52e66ca4.png",
+        "sha256": "f4ff3f17993be3e0cae791f6d663e1a0fe26890dd57dfc9155fb7cbe52e66ca4",
+        "bytes": 98303
       }
     }
   ]
