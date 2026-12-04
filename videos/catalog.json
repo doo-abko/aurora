@@ -14,18 +14,18 @@
         "en-US": "Store background update test"
       },
       "thumbnail": {
-        "url": "thumbnails/0451efe7e1826c373151844f935e79b990da5f714f19f8e7d9cac765cbac9d9b.png",
-        "sha256": "0451efe7e1826c373151844f935e79b990da5f714f19f8e7d9cac765cbac9d9b",
-        "bytes": 180962
+        "url": "thumbnails/4b9d6612b3635a192a1bf9c3b5c88f80a7c9c3fd9197d1275ce0c3ad1dd52d82.png",
+        "sha256": "4b9d6612b3635a192a1bf9c3b5c88f80a7c9c3fd9197d1275ce0c3ad1dd52d82",
+        "bytes": 181506
       },
-      "bytes": 53576,
-      "version": "1.0.0",
-      "url": "packages/aurora-qa-tidal-video-1.0.0.arvid",
-      "sha256": "50463a42f0d909d5a280545e055a828d3e95ef7207d9cbe8fbb74988b05473e9",
+      "bytes": 52720,
+      "version": "1.0.1",
+      "url": "packages/aurora-qa-tidal-video-1.0.1.arvid",
+      "sha256": "2bba4ac9f85bb4604cdfffa9d3e7f4b73064ece8ed9eb47ba5dedb8db694a9de",
       "metadata": {
         "creator": "doo",
-        "createdAt": "2026-12-04T10:09:45.251Z",
-        "updatedAt": "2026-12-04T10:09:45.251Z"
+        "createdAt": "2026-12-04T10:13:02.871Z",
+        "updatedAt": "2026-12-04T10:13:02.871Z"
       },
       "minAppVersion": "0.1.85",
       "compatibility": {
