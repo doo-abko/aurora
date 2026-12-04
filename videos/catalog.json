@@ -1,0 +1,37 @@
+{
+  "format": "aurora-video-catalog",
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "aurora-qa-tidal-video",
+      "name": {
+        "ko-KR": "[테스트] 오로라 웨이브 동영상",
+        "en-US": "[TEST] Aurora waves video"
+      },
+      "category": "video",
+      "description": {
+        "ko-KR": "스토어 다운로드 및 배경 업데이트 확인용",
+        "en-US": "Store background update test"
+      },
+      "thumbnail": {
+        "url": "thumbnails/0451efe7e1826c373151844f935e79b990da5f714f19f8e7d9cac765cbac9d9b.png",
+        "sha256": "0451efe7e1826c373151844f935e79b990da5f714f19f8e7d9cac765cbac9d9b",
+        "bytes": 180962
+      },
+      "bytes": 53576,
+      "version": "1.0.0",
+      "url": "packages/aurora-qa-tidal-video-1.0.0.arvid",
+      "sha256": "50463a42f0d909d5a280545e055a828d3e95ef7207d9cbe8fbb74988b05473e9",
+      "metadata": {
+        "creator": "doo",
+        "createdAt": "2026-12-04T10:09:45.251Z",
+        "updatedAt": "2026-12-04T10:09:45.251Z"
+      },
+      "minAppVersion": "0.1.85",
+      "compatibility": {
+        "minAppVersion": "0.1.85",
+        "dependencies": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "documentId": "2950c9ac-0154-4a5b-b47a-2155ebafa14b",
+  "revision": 1,
+  "kind": "video",
+  "title": "[테스트] 오로라 웨이브 동영상",
+  "version": "1.0.0",
+  "metadata": {
+    "creator": "doo",
+    "createdAt": "2026-12-04T10:09:45.251Z",
+    "updatedAt": "2026-12-04T10:09:45.251Z"
+  },
+  "compatibility": {
+    "minAppVersion": "0.1.85",
+    "dependencies": []
+  },
+  "files": [
+    {
+      "path": "videos/packages/aurora-qa-tidal-video-1.0.0.arvid",
+      "sha256": "50463a42f0d909d5a280545e055a828d3e95ef7207d9cbe8fbb74988b05473e9",
+      "bytes": 53576
+    },
+    {
+      "path": "videos/thumbnails/0451efe7e1826c373151844f935e79b990da5f714f19f8e7d9cac765cbac9d9b.png",
+      "sha256": "0451efe7e1826c373151844f935e79b990da5f714f19f8e7d9cac765cbac9d9b",
+      "bytes": 180962
+    },
+    {
+      "path": "videos/catalog.json",
+      "sha256": "51b6a64a4575959c67cc75dc16896ca75bb2b542c7ed00e5b20faec4006bec40",
+      "bytes": 1155
+    }
+  ]
+}
