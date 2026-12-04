@@ -1,0 +1,37 @@
+{
+  "format": "aurora-image-catalog",
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "aurora-qa-tidal-image",
+      "name": {
+        "ko-KR": "[테스트] 오로라 웨이브 이미지",
+        "en-US": "[TEST] Aurora waves image"
+      },
+      "category": "image",
+      "description": {
+        "ko-KR": "스토어 다운로드 및 배경 업데이트 확인용",
+        "en-US": "Store background update test"
+      },
+      "thumbnail": {
+        "url": "thumbnails/103e2fd70ddc4be2793a782475d8bcbffb670c33b053fe553f8b86310d7ec171.png",
+        "sha256": "103e2fd70ddc4be2793a782475d8bcbffb670c33b053fe553f8b86310d7ec171",
+        "bytes": 234915
+      },
+      "bytes": 241942,
+      "version": "1.0.0",
+      "url": "packages/aurora-qa-tidal-image-1.0.0.arimg",
+      "sha256": "e7cf854ebe4b4e072e722cf99ff3b775e3511e60348442b76729fd4af87d9d2d",
+      "metadata": {
+        "creator": "doo",
+        "createdAt": "2026-12-04T10:05:47.090Z",
+        "updatedAt": "2026-12-04T10:06:52.497Z"
+      },
+      "minAppVersion": "0.1.85",
+      "compatibility": {
+        "minAppVersion": "0.1.85",
+        "dependencies": []
+      }
+    }
+  ]
+}
