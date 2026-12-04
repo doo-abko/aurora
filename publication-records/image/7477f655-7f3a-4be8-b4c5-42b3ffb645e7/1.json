@@ -1,0 +1,33 @@
+{
+  "documentId": "7477f655-7f3a-4be8-b4c5-42b3ffb645e7",
+  "revision": 1,
+  "kind": "image",
+  "title": "[테스트] 오로라 웨이브 이미지",
+  "version": "1.0.1",
+  "metadata": {
+    "creator": "doo",
+    "createdAt": "2026-12-04T10:12:29.746Z",
+    "updatedAt": "2026-12-04T10:12:29.746Z"
+  },
+  "compatibility": {
+    "minAppVersion": "0.1.85",
+    "dependencies": []
+  },
+  "files": [
+    {
+      "path": "images/packages/aurora-qa-tidal-image-1.0.1.arimg",
+      "sha256": "f065a7ce6030bf25a9208cd58266212185dcf30d14a25c29f91be7efa531c3d8",
+      "bytes": 242666
+    },
+    {
+      "path": "images/thumbnails/4b9d6612b3635a192a1bf9c3b5c88f80a7c9c3fd9197d1275ce0c3ad1dd52d82.png",
+      "sha256": "4b9d6612b3635a192a1bf9c3b5c88f80a7c9c3fd9197d1275ce0c3ad1dd52d82",
+      "bytes": 181506
+    },
+    {
+      "path": "images/catalog.json",
+      "sha256": "10993131d055ac3955c7b3fcf20f84d6c205eee1318fde2dfbac2f24f75b049f",
+      "bytes": 1156
+    }
+  ]
+}

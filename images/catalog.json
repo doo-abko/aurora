@@ -14,18 +14,18 @@
         "en-US": "Store background update test"
       },
       "thumbnail": {
-        "url": "thumbnails/103e2fd70ddc4be2793a782475d8bcbffb670c33b053fe553f8b86310d7ec171.png",
-        "sha256": "103e2fd70ddc4be2793a782475d8bcbffb670c33b053fe553f8b86310d7ec171",
-        "bytes": 234915
+        "url": "thumbnails/4b9d6612b3635a192a1bf9c3b5c88f80a7c9c3fd9197d1275ce0c3ad1dd52d82.png",
+        "sha256": "4b9d6612b3635a192a1bf9c3b5c88f80a7c9c3fd9197d1275ce0c3ad1dd52d82",
+        "bytes": 181506
       },
-      "bytes": 241942,
-      "version": "1.0.0",
-      "url": "packages/aurora-qa-tidal-image-1.0.0.arimg",
-      "sha256": "e7cf854ebe4b4e072e722cf99ff3b775e3511e60348442b76729fd4af87d9d2d",
+      "bytes": 242666,
+      "version": "1.0.1",
+      "url": "packages/aurora-qa-tidal-image-1.0.1.arimg",
+      "sha256": "f065a7ce6030bf25a9208cd58266212185dcf30d14a25c29f91be7efa531c3d8",
       "metadata": {
         "creator": "doo",
-        "createdAt": "2026-12-04T10:05:47.090Z",
-        "updatedAt": "2026-12-04T10:06:52.497Z"
+        "createdAt": "2026-12-04T10:12:29.746Z",
+        "updatedAt": "2026-12-04T10:12:29.746Z"
       },
       "minAppVersion": "0.1.85",
       "compatibility": {
